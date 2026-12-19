@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="760" fill="#111213"/>
+  <text x="30" y="42" fill="#f5f6f7" font-size="24" font-weight="bold">ARTIMIR V2 — M.8 : schéma de distribution des alimentations (pré-dimensionnement)</text>
+  <text x="30" y="66" fill="#C9CCD1" font-size="14">19/12/2026 — v1 — valeurs sous hypothèses, sections et fusibles À TRANCHER après mesures — aucun achat</text>
+
+  <!-- 230V source -->
+  <rect x="30" y="100" width="180" height="80" rx="8" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="46" y="128" fill="#f5f6f7" font-size="16" font-weight="bold">230 V AC ∋</text>
+  <text x="46" y="152" fill="#C9CCD1" font-size="13">secteur 50 Hz</text>
+
+  <line x1="210" y1="140" x2="260" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="260" y="100" width="240" height="80" rx="8" fill="#16191d" stroke="#e0a030" stroke-width="2"/>
+  <text x="274" y="126" fill="#f5f6f7" font-size="14" font-weight="bold">Q0 : sectionneur + DDR 30 mA</text>
+  <text x="274" y="146" fill="#C9CCD1" font-size="13">+ disjoncteur 6 A (Hypothèse)</text>
+  <text x="274" y="166" fill="#e0a030" font-size="12">PE relié aux masses métalliques</text>
+
+  <line x1="500" y1="140" x2="550" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="550" y="112" width="130" height="56" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="566" y="138" fill="#f5f6f7" font-size="14" font-weight="bold">F1 3,15 A T</text>
+  <text x="566" y="156" fill="#C9CCD1" font-size="12">(Hypothèse)</text>
+
+  <!-- 230V bus -->
+  <line x1="680" y1="140" x2="1150" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <line x1="700" y1="140" x2="700" y2="200" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="860" y1="140" x2="860" y2="200" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="1010" y1="140" x2="1010" y2="200" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="1140" y1="140" x2="1140" y2="200" stroke="#f5f6f7" stroke-width="2"/>
+
+  <!-- loads 230 -->
+  <rect x="610" y="200" width="180" height="100" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="624" y="224" fill="#f5f6f7" font-size="14" font-weight="bold">PC fixe (Ryzen 5 + RTX 5060)</text>
+  <text x="624" y="244" fill="#C9CCD1" font-size="12">320 W max pire cas (Calc/Hyp)</text>
+  <text x="624" y="262" fill="#C9CCD1" font-size="12">pointe 420 W (Hyp) — à mesurer</text>
+  <text x="624" y="284" fill="#8fa8dd" font-size="12">prise/cordon d'origine + PE</text>
+
+  <rect x="800" y="200" width="150" height="100" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="814" y="224" fill="#f5f6f7" font-size="14" font-weight="bold">Écran Lenovo</text>
+  <text x="814" y="244" fill="#C9CCD1" font-size="12">14,5 W typ</text>
+  <text x="814" y="262" fill="#C9CCD1" font-size="12">21 W max (Fabricant)</text>
+  <text x="814" y="282" fill="#8fa8dd" font-size="12">cordon d'origine</text>
+
+  <rect x="960" y="200" width="200" height="100" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="974" y="224" fill="#f5f6f7" font-size="14" font-weight="bold">Audio (M.12)</text>
+  <text x="974" y="244" fill="#C9CCD1" font-size="12">candidat barre de son</text>
+  <text x="974" y="262" fill="#C9CCD1" font-size="12">15 W nom / 50 W pointe (Hyp)</text>
+  <text x="974" y="282" fill="#8fa8dd" font-size="12">à mesurer selon choix</text>
+
+  <!-- 12V PSU -->
+  <rect x="30" y="340" width="250" height="120" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="44" y="366" fill="#f5f6f7" font-size="14" font-weight="bold">Alim 12 V DC (10 A max)</text>
+  <text x="44" y="386" fill="#C9CCD1" font-size="12">120 W — LEDMO 120 W 10 A évoquée</text>
+  <text x="44" y="404" fill="#C9CCD1" font-size="12">présence et référence à confirmer</text>
+  <text x="44" y="424" fill="#e0a030" font-size="12">F2 : 7,5 ou 10 A ? → après mesure</text>
+  <text x="44" y="444" fill="#e0a030" font-size="12">du courant de blocage</text>
+  <line x1="140" y1="240" x2="140" y2="340" stroke="#C9CCD1" stroke-width="2" stroke-dasharray="4 4"/>
+
+  <line x1="280" y1="400" x2="330" y2="400" stroke="#f5f6f7" stroke-width="3"/>
+  <text x="286" y="392" fill="#C9CCD1" font-size="11">+12 V après F2</text>
+  <rect x="330" y="372" width="130" height="56" rx="6" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="346" y="396" fill="#f5f6f7" font-size="13" font-weight="bold">K2 puissance</text>
+  <text x="346" y="414" fill="#C9CCD1" font-size="12">coupure AU (M.6)</text>
+  <line x1="460" y1="400" x2="520" y2="400" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="520" y="366" width="140" height="68" rx="6" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="534" y="390" fill="#f5f6f7" font-size="13" font-weight="bold">BTS7960</text>
+  <text x="534" y="408" fill="#C9CCD1" font-size="12">câble 2,5 mm²</text>
+  <text x="534" y="424" fill="#C9CCD1" font-size="12">vers vérin</text>
+  <line x1="660" y1="400" x2="710" y2="400" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="710" y="366" width="160" height="68" rx="6" fill="#2C4580" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="724" y="390" fill="#f5f6f7" font-size="13" font-weight="bold">Vérin OK648</text>
+  <text x="724" y="408" fill="#C9CCD1" font-size="12">3 A nom (Hyp) / 5 A max</text>
+  <text x="724" y="424" fill="#C9CCD1" font-size="12">blocage : à mesurer</text>
+
+  <!-- control branch -->
+  <line x1="140" y1="460" x2="140" y2="520" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="140" y1="520" x2="380" y2="520" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="380" y="490" width="240" height="60" rx="6" fill="#16191d" stroke="#5fd38d" stroke-width="1.5"/>
+  <text x="394" y="514" fill="#5fd38d" font-size="13" font-weight="bold">F3 1 A → boucle AU (2 NF) → K1/K2</text>
+  <text x="394" y="534" fill="#C9CCD1" font-size="12">circuit de commande 12 V (M.6)</text>
+
+  <!-- 5V LED PSU -->
+  <rect x="30" y="590" width="300" height="130" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="44" y="616" fill="#f5f6f7" font-size="14" font-weight="bold">Alim 5 V LED (LRS-100-5 candidat)</text>
+  <text x="44" y="636" fill="#C9CCD1" font-size="12">5 V / 18 A / 90 W — non validé</text>
+  <text x="44" y="654" fill="#C9CCD1" font-size="12">WS2812B : 108 px (Hyp) = 2 A moyen</text>
+  <text x="44" y="672" fill="#C9CCD1" font-size="12">6,5 A max blanc = 32,5 W</text>
+  <text x="44" y="692" fill="#e0a030" font-size="12">câble 4 mm² ou 2 × 2,5 mm² — ΔU ≤ 3 %</text>
+  <line x1="80" y1="240" x2="80" y2="590" stroke="#C9CCD1" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="330" y1="655" x2="420" y2="655" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="420" y="625" width="300" height="60" rx="6" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="434" y="649" fill="#f5f6f7" font-size="13" font-weight="bold">Bandes LED 2 montants verticaux</text>
+  <text x="434" y="669" fill="#C9CCD1" font-size="12">injection par montant — longueur à relever</text>
+
+  <!-- 5V logic -->
+  <rect x="780" y="490" width="390" height="170" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="794" y="516" fill="#f5f6f7" font-size="14" font-weight="bold">5 V logique : USB PC → Arduino Mega</text>
+  <text x="794" y="538" fill="#C9CCD1" font-size="12">Arduino 0,06 A + driver VCC 0,02 A + capteurs 0,05 A</text>
+  <text x="794" y="558" fill="#C9CCD1" font-size="12">+ caméra USB 0,3–0,5 A (Hyp) → préférer port USB 3.0</text>
+  <text x="794" y="580" fill="#5fd38d" font-size="12">Masse commune unique au niveau de l'alim 12 V</text>
+  <text x="794" y="600" fill="#5fd38d" font-size="12">(GND driver B- = GND alim = GND Arduino en 1 point)</text>
+  <text x="794" y="622" fill="#e0a030" font-size="12">Faisceaux puissance (vérin, LED) séparés des signaux</text>
+  <text x="794" y="644" fill="#e0a030" font-size="12">(USB, HDMI, audio, capteurs)</text>
+
+  <!-- totals -->
+  <rect x="640" y="690" width="530" height="52" rx="6" fill="#1C2E57" stroke="#2C4580" stroke-width="1.5"/>
+  <text x="654" y="712" fill="#f5f6f7" font-size="13" font-weight="bold">Total AC (Hyp) : ≈ 470 W nominal / ≈ 723 W pointe → 2,0–3,1 A à 230 V</text>
+  <text x="654" y="732" fill="#C9CCD1" font-size="13">Total 12 V : 36 W nominal / 96 W scénario 8 A → alim 120 W suffisante sous réserve de mesure</text>
+</svg>

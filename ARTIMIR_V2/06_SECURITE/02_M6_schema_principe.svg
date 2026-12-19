@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="860" fill="#111213"/>
+  <text x="30" y="42" fill="#f5f6f7" font-size="24" font-weight="bold">ARTIMIR V2 — M.6 : schéma de principe arrêt d'urgence et coupure puissance (proposition PB-29)</text>
+  <text x="30" y="66" fill="#C9CCD1" font-size="14">19/12/2026 — v1 — NON VALIDÉ — à faire valider par l'enseignant — ne constitue pas une conformité ISO 13850 / IEC 60204-1</text>
+
+  <!-- AC supply -->
+  <rect x="30" y="100" width="230" height="250" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="46" y="126" fill="#f5f6f7" font-size="15" font-weight="bold">230 V AC (secteur)</text>
+  <text x="46" y="152" fill="#C9CCD1" font-size="13">Q0 : sectionneur + DDR 30 mA</text>
+  <text x="46" y="172" fill="#C9CCD1" font-size="13">         + disjoncteur 6 A (à confirmer)</text>
+  <text x="46" y="198" fill="#C9CCD1" font-size="13">F1 : fusible 3,15 A T</text>
+  <text x="46" y="224" fill="#8fa8dd" font-size="13">→ PC (320 W)</text>
+  <text x="46" y="244" fill="#8fa8dd" font-size="13">→ écran (14,5–21 W)</text>
+  <text x="46" y="264" fill="#8fa8dd" font-size="13">→ audio (à mesurer)</text>
+  <text x="46" y="284" fill="#8fa8dd" font-size="13">→ alim 5 V LED (LRS-100-5)</text>
+  <text x="46" y="304" fill="#8fa8dd" font-size="13">→ alim 12 V (10 A max)</text>
+  <text x="46" y="330" fill="#e0a030" font-size="12">PE : terre des masses métalliques (vert-jaune)</text>
+
+  <!-- 12V PSU -->
+  <rect x="300" y="100" width="260" height="110" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="316" y="126" fill="#f5f6f7" font-size="15" font-weight="bold">Alimentation 12 V DC</text>
+  <text x="316" y="150" fill="#C9CCD1" font-size="13">+12 V / GND — 10 A max (à confirmer)</text>
+  <text x="316" y="170" fill="#C9CCD1" font-size="13">F2 : fusible 12 V — calibre après mesure</text>
+  <text x="316" y="190" fill="#C9CCD1" font-size="13">du courant de blocage (7,5 ou 10 A ?)</text>
+
+  <!-- Power chain -->
+  <line x1="560" y1="140" x2="620" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="620" y="112" width="150" height="56" rx="6" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="636" y="136" fill="#f5f6f7" font-size="14" font-weight="bold">K2 puissance</text>
+  <text x="636" y="156" fill="#C9CCD1" font-size="12">NO + NF auxiliaire</text>
+  <line x1="770" y1="140" x2="826" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="826" y="106" width="140" height="68" rx="6" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="840" y="130" fill="#f5f6f7" font-size="14" font-weight="bold">BTS7960</text>
+  <text x="840" y="148" fill="#C9CCD1" font-size="12">B+ / B-</text>
+  <text x="840" y="164" fill="#C9CCD1" font-size="12">M+ / M-</text>
+  <line x1="966" y1="140" x2="1016" y2="140" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="1016" y="106" width="150" height="68" rx="6" fill="#2C4580" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="1032" y="130" fill="#f5f6f7" font-size="14" font-weight="bold">Vérin OK648</text>
+  <text x="1032" y="148" fill="#C9CCD1" font-size="12">12 V, 1 000 N</text>
+  <text x="1032" y="164" fill="#C9CCD1" font-size="12">TVS + 100 nF</text>
+
+  <!-- Control chain -->
+  <rect x="300" y="270" width="870" height="270" rx="8" fill="#16191d" stroke="#5fd38d" stroke-width="1.5"/>
+  <text x="316" y="298" fill="#5fd38d" font-size="16" font-weight="bold">Circuit de commande 12 V — sans logiciel (proposition)</text>
+
+  <line x1="316" y1="340" x2="360" y2="340" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="316" y="330" fill="#C9CCD1" font-size="12">+12 V après F3 (1 A)</text>
+  <rect x="360" y="316" width="160" height="48" rx="6" fill="#111213" stroke="#e0a030" stroke-width="2"/>
+  <text x="372" y="336" fill="#f5f6f7" font-size="13" font-weight="bold">AU visiteur</text>
+  <text x="372" y="354" fill="#C9CCD1" font-size="12">2 NF en série, accroché</text>
+  <line x1="520" y1="340" x2="566" y2="340" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="566" y="316" width="160" height="48" rx="6" fill="#111213" stroke="#e0a030" stroke-width="2"/>
+  <text x="578" y="336" fill="#f5f6f7" font-size="13" font-weight="bold">AU opérateur</text>
+  <text x="578" y="354" fill="#C9CCD1" font-size="12">2 NF en série, accroché</text>
+  <line x1="726" y1="340" x2="780" y2="340" stroke="#f5f6f7" stroke-width="2"/>
+  <circle cx="780" cy="340" r="6" fill="#f5f6f7"/>
+  <text x="770" y="326" fill="#C9CCD1" font-size="12">nœud N</text>
+
+  <!-- branch S_marche and K1 self hold -->
+  <line x1="780" y1="340" x2="780" y2="392" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="780" y1="392" x2="820" y2="392" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="820" y="368" width="140" height="48" rx="6" fill="#111213" stroke="#C9CCD1" stroke-width="2"/>
+  <text x="832" y="388" fill="#f5f6f7" font-size="13" font-weight="bold">S_marche</text>
+  <text x="832" y="406" fill="#C9CCD1" font-size="12">NO impulsionnel</text>
+  <line x1="960" y1="392" x2="1010" y2="392" stroke="#f5f6f7" stroke-width="2"/>
+
+  <line x1="780" y1="340" x2="780" y2="470" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="780" y1="440" x2="820" y2="440" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="820" y="416" width="140" height="48" rx="6" fill="#111213" stroke="#C9CCD1" stroke-width="2"/>
+  <text x="832" y="436" fill="#f5f6f7" font-size="13" font-weight="bold">K1-a</text>
+  <text x="832" y="454" fill="#C9CCD1" font-size="12">auto-maintien NO</text>
+  <line x1="960" y1="440" x2="1010" y2="440" stroke="#f5f6f7" stroke-width="2"/>
+  <line x1="960" y1="392" x2="960" y2="440" stroke="#f5f6f7" stroke-width="2"/>
+
+  <line x1="1010" y1="416" x2="1050" y2="416" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="1050" y="388" width="106" height="56" rx="6" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="1062" y="410" fill="#f5f6f7" font-size="14" font-weight="bold">Bobine K1</text>
+  <text x="1062" y="430" fill="#C9CCD1" font-size="12">D1 roue libre</text>
+
+  <!-- K1-b -> K2 coil -->
+  <rect x="820" y="510" width="140" height="40" rx="6" fill="#111213" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="832" y="534" fill="#f5f6f7" font-size="13" font-weight="bold">K1-b (NO)</text>
+  <line x1="960" y1="530" x2="1000" y2="530" stroke="#f5f6f7" stroke-width="2"/>
+  <rect x="1000" y="504" width="150" height="52" rx="6" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
+  <text x="1012" y="526" fill="#f5f6f7" font-size="14" font-weight="bold">Bobine K2</text>
+  <text x="1012" y="544" fill="#C9CCD1" font-size="12">D2 + Zener</text>
+  <line x1="780" y1="530" x2="820" y2="530" stroke="#f5f6f7" stroke-width="2"/>
+
+  <!-- feedback NF K2 in K1 coil path (proposal) -->
+  <rect x="400" y="430" width="340" height="80" rx="6" fill="none" stroke="#e0a030" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="414" y="454" fill="#e0a030" font-size="13" font-weight="bold">À AJOUTER (proposition) : contact NF auxiliaire de K2 en série</text>
+  <text x="414" y="474" fill="#e0a030" font-size="12">dans la bobine de K1 → si K2 colle, K1 ne peut pas se réarmer.</text>
+  <text x="414" y="492" fill="#e0a030" font-size="12">≥ 2 canaux / relais de sécurité : point à valider avec l'enseignant.</text>
+
+  <!-- Arduino monitoring -->
+  <rect x="30" y="570" width="560" height="230" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="46" y="598" fill="#f5f6f7" font-size="15" font-weight="bold">Surveillance et pilotage (NON sécuritaire) — Arduino Mega</text>
+  <text x="46" y="626" fill="#C9CCD1" font-size="13">• USB vers PC (115200 bauds)</text>
+  <text x="46" y="648" fill="#C9CCD1" font-size="13">• RPWM/LPWM/R_EN/L_EN → BTS7960 (PWM = 0 au boot, pull-down)</text>
+  <text x="46" y="670" fill="#C9CCD1" font-size="13">• R_IS / L_IS → A0/A1 : mesure image du courant</text>
+  <text x="46" y="692" fill="#C9CCD1" font-size="13">• Fins de course haut/bas NF → D2/D3 (interruptions)</text>
+  <text x="46" y="714" fill="#C9CCD1" font-size="13">• Contact auxiliaire K1 → D22 (état puissance armée)</text>
+  <text x="46" y="736" fill="#C9CCD1" font-size="13">• Diviseur sur B+ aval K2 → A2 (détection K2 collé)</text>
+  <text x="46" y="758" fill="#C9CCD1" font-size="13">• Capteur position externe → A3 (ou bus selon modèle)</text>
+  <text x="46" y="782" fill="#5fd38d" font-size="13">Règle : l'Arduino met PWM = 0 dès que K1 est ouvert ; il ne commande jamais K1/K2.</text>
+
+  <!-- Signalisation -->
+  <rect x="620" y="570" width="550" height="230" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="636" y="598" fill="#f5f6f7" font-size="15" font-weight="bold">Signalisation câblée et états</text>
+  <circle cx="650" cy="626" r="8" fill="#5fd38d"/>
+  <text x="668" y="631" fill="#C9CCD1" font-size="13">LED « puissance armée » (parallèle bobine K2)</text>
+  <circle cx="650" cy="656" r="8" fill="#e0a030"/>
+  <text x="668" y="661" fill="#C9CCD1" font-size="13">Voyant AU actif (câblé)</text>
+  <circle cx="650" cy="686" r="8" fill="#d94a4a"/>
+  <text x="668" y="691" fill="#C9CCD1" font-size="13">Défaut (Arduino, non sécuritaire)</text>
+  <text x="636" y="726" fill="#8fa8dd" font-size="13">Rappel ISO 13850:2015 §4.1.1.2 :</text>
+  <text x="636" y="746" fill="#C9CCD1" font-size="13">— l'AU est maintenu jusqu'au réarmement manuel ;</text>
+  <text x="636" y="766" fill="#C9CCD1" font-size="13">— le réarmement ne déclenche pas le démarrage ;</text>
+  <text x="636" y="786" fill="#C9CCD1" font-size="13">— nouvelle impulsion S_marche obligatoire.</text>
+</svg>

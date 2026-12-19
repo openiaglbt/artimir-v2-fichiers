@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="920" viewBox="0 0 1300 920" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1300" height="920" fill="#ffffff"/>
+  <text x="40" y="42" font-size="24" font-weight="bold" fill="#111213">ARTIMIR V2 — M.21 — Boîtier Arduino Mega 2560 Rev3 (PETG) — plan coté de concept</text>
+  <text x="40" y="66" font-size="14" fill="#555">19/12/2026 — unités : mm — cotes carte : fabricant Arduino (PCB 101,6 × 53,34 ; 6 trous Ø3,2) ; positions connecteurs À MESURER — ne vaut pas plan de fabrication.</text>
+
+  <!-- ===== VUE DESSUS (couvercle retiré) ===== -->
+  <text x="60" y="108" font-size="17" font-weight="bold" fill="#1C2E57">Vue de dessus — corps, couvercle retiré</text>
+  <!-- Corps 112.8 x 63.8 à l'échelle 5 px/mm : 564 x 319 -->
+  <g transform="translate(80,140)">
+    <!-- paroi extérieure -->
+    <rect x="0" y="0" width="564" height="319" fill="#E8EAEE" stroke="#111213" stroke-width="2.5"/>
+    <!-- cavité (paroi 2.4 -> 12 px) -->
+    <rect x="12" y="12" width="540" height="295" fill="#FFFFFF" stroke="#111213" stroke-width="1.2"/>
+    <!-- PCB 101.6 x 53.34 -> 508 x 266.7, origine PCB (5.6,5.23) -> (28,26.15) -->
+    <rect x="28" y="26.2" width="508" height="266.7" fill="#DDEFE0" stroke="#2e7d32" stroke-width="1.6" stroke-dasharray="7 4"/>
+    <text x="282" y="150" font-size="15" fill="#2e7d32" text-anchor="middle">PCB Arduino Mega 2560 Rev3</text>
+    <text x="282" y="170" font-size="13" fill="#2e7d32" text-anchor="middle">101,6 × 53,34 mm</text>
+    <!-- trous PCB (coordonnées boitier *5) -->
+    <!-- (19.57,7.77) (20.84,56.03) (71.64,12.85) (71.64,40.79) (90.17+5.6=95.77,56.03+? -> 95.77*5) -->
+    <g fill="#B71C1C">
+      <circle cx="97.9" cy="38.9" r="4"/><circle cx="104.2" cy="280.2" r="4"/>
+      <circle cx="358.2" cy="64.3" r="4"/><circle cx="358.2" cy="204.0" r="4"/>
+      <circle cx="478.9" cy="280.2" r="4"/><circle cx="510.6" cy="38.9" r="4"/>
+    </g>
+    <!-- entretoises 6x6 aux 4 trous -->
+    <g fill="none" stroke="#B71C1C" stroke-width="1.2">
+      <rect x="82.9" y="23.9" width="30" height="30"/><rect x="89.2" y="265.2" width="30" height="30"/>
+      <rect x="343.2" y="49.3" width="30" height="30"/><rect x="343.2" y="189" width="30" height="30"/>
+    </g>
+    <!-- bossages de coin 6x6 -> 30x30 -->
+    <g fill="#C9CCD1" stroke="#111213" stroke-width="1">
+      <rect x="12" y="12" width="30" height="30"/><rect x="522" y="12" width="30" height="30"/>
+      <rect x="12" y="277" width="30" height="30"/><rect x="522" y="277" width="30" height="30"/>
+    </g>
+    <!-- Ouverture provisoire cote X=0 : y 6..52 -> 30..260 ; z>8 (vue de dessus : bande) -->
+    <rect x="0" y="30" width="12" height="230" fill="#F49E4C" stroke="#B85C00" stroke-width="1"/>
+    <!-- 6 fenetres laterales : x 20..30 -> 100..150 px, etc ; y 0..2.4 et 61.4..63.8 -->
+    <g fill="#F49E4C" stroke="#B85C00" stroke-width="1">
+      <rect x="100" y="0" width="50" height="12"/><rect x="165" y="0" width="50" height="12"/><rect x="230" y="0" width="50" height="12"/>
+      <rect x="295" y="0" width="50" height="12"/><rect x="360" y="0" width="50" height="12"/><rect x="425" y="0" width="50" height="12"/>
+      <rect x="100" y="307" width="50" height="12"/><rect x="165" y="307" width="50" height="12"/><rect x="230" y="307" width="50" height="12"/>
+      <rect x="295" y="307" width="50" height="12"/><rect x="360" y="307" width="50" height="12"/><rect x="425" y="307" width="50" height="12"/>
+    </g>
+    <text x="4" y="-6" font-size="12" fill="#B85C00">Ouverture provisoire USB + jack (y 6→52)</text>
+    <!-- cotes -->
+    <line x1="0" y1="350" x2="564" y2="350" stroke="#111213" stroke-width="1"/>
+    <text x="282" y="370" font-size="14" fill="#111213" text-anchor="middle">112,8 (hors tout) — cavité 108,0</text>
+    <line x1="600" y1="0" x2="600" y2="319" stroke="#111213" stroke-width="1"/>
+    <text x="620" y="165" font-size="14" fill="#111213">63,8 (hors tout)</text>
+    <text x="620" y="185" font-size="14" fill="#111213">cavité 59,0</text>
+    <text x="620" y="225" font-size="13" fill="#555">Fenêtres latérales : 6 × (10 × 8),</text>
+    <text x="620" y="243" font-size="13" fill="#555">z 14→22, x 20→95</text>
+    <text x="620" y="265" font-size="13" fill="#555">Entretoises : 4 × 6×6, h 4,</text>
+    <text x="620" y="283" font-size="13" fill="#555">trous carte M3 Ø2,7</text>
+  </g>
+
+  <!-- ===== VUE DE COTE (coupe longitudinale) ===== -->
+  <text x="60" y="540" font-size="17" font-weight="bold" fill="#1C2E57">Vue de côté (coupe) — X/Z</text>
+  <g transform="translate(80,570)">
+    <!-- echelle 5 px/mm : 112.8 -> 564 ; z 29 -> 145 -->
+    <!-- fond -->
+    <rect x="0" y="118" width="564" height="12" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+    <!-- mur X=0 bas + haut -->
+    <rect x="0" y="88" width="12" height="30" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+    <!-- mur X=OUT_X -->
+    <rect x="552" y="12" width="12" height="118" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+    <!-- bossage de coin droite (pleine hauteur) -->
+    <rect x="522" y="12" width="30" height="118" fill="#E8EAEE" stroke="#111213" stroke-width="1"/>
+    <!-- entretoise a x=66.04 -> 5.6+66.04=71.64 -> 358.2 px ; h=4 -> 20 px depuis z=2.4 (12px) -->
+    <rect x="343.2" y="78" width="30" height="20" fill="#C9CCD1" stroke="#111213" stroke-width="1"/>
+    <!-- PCB a z=6.4..8.0 -> 32..40 px depuis le haut (z=0 en bas : y = 130 - z*5) -->
+    <rect x="28" y="90" width="508" height="8" fill="#DDEFE0" stroke="#2e7d32" stroke-width="1.5"/>
+    <!-- composants ~ z 8..22 -> 40..110 px  -->
+    <rect x="34" y="62" width="40" height="48" fill="#A9C7F5" stroke="#1C2E57" stroke-width="1"/>
+    <text x="116" y="84" font-size="12" fill="#1C2E57">connecteur USB-B / jack (à mesurer)</text>
+    <!-- couvercle -->
+    <rect x="0" y="0" width="564" height="12" fill="#E8EAEE" stroke="#111213" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="300" y="-6" font-size="12" fill="#555">couvercle (jeu 0,2 au-dessus du corps)</text>
+    <!-- cotes hauteurs a droite -->
+    <line x1="600" y1="0" x2="600" y2="130" stroke="#111213" stroke-width="1"/>
+    <text x="612" y="20" font-size="13" fill="#111213">total ≈ 29,0</text>
+    <text x="612" y="40" font-size="13" fill="#111213">corps 26,4 (T + 24)</text>
+    <text x="612" y="60" font-size="13" fill="#111213">fond 2,4</text>
+    <text x="612" y="80" font-size="13" fill="#111213">entretoise 4,0</text>
+    <text x="612" y="100" font-size="13" fill="#111213">PCB 1,6 — dessus à z=8,0</text>
+    <text x="612" y="120" font-size="13" fill="#555">cavité 24 (jeu ≈ 3,9 au-dessus composants)</text>
+  </g>
+
+  <!-- ===== COUVERCLE ===== -->
+  <text x="60" y="760" font-size="17" font-weight="bold" fill="#1C2E57">Couvercle (imprimé à plat) — 112,8 × 63,8 × 2,4 mm</text>
+  <g transform="translate(80,780)">
+    <rect x="0" y="0" width="564" height="80" fill="#E8EAEE" stroke="#111213" stroke-width="1.8"/>
+    <!-- 10 fentes 2,5 x 24 mm : x 20+8i, y 20..44 -> 5 px/mm : y 100..220 impossible dans 80px: utiliser scale 2 px/mm -->
+  </g>
+  <text x="660" y="800" font-size="13" fill="#333">10 fentes de ventilation 2,5 × 24 mm (x = 20 + 8·i, i = 0…9 ; y 20→44)</text>
+  <text x="660" y="820" font-size="13" fill="#333">4 trous Ø3,2 aux coins (axe à 5,4 mm des bords)</text>
+  <text x="660" y="840" font-size="13" fill="#333">Impression : corps ouverture vers le haut ; couvercle à plat ; PETG 240–250 °C, lit 80 °C</text>
+  <text x="660" y="860" font-size="13" fill="#333">3 périmètres (2,4 mm), couche 0,2, remplissage 25–30 %, aucun support</text>
+  <text x="660" y="880" font-size="13" fill="#333">Gabarit d'essai conseillé : 1 mur avec 2 fenêtres (100 mm) avant la pièce complète</text>
+
+  <text x="40" y="905" font-size="12" fill="#666">ARTIMIR_V2/03_CAO/BOITIER_ARDUINO/ — sources : Arduino Mega 2560 Rev3 (fabricant), 19/12/2026 — concept à valider par impression et mesure de la carte réelle.</text>
+</svg>

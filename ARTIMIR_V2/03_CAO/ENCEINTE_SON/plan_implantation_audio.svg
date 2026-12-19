@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="960" height="640" fill="#f5f6f7"/>
+  <text x="30" y="34" font-size="20" font-weight="bold" fill="#111213">ARTIMIR V2 — M.12 : implantation de l'enceinte et potence de support</text>
+  <text x="30" y="56" font-size="13" fill="#444">Concept du 19/12/2026 — cotes en mm — non imprimé, non mesuré, non validé — M.1 non modifiée</text>
+
+  <!-- Vue de face : borne, écran, barre, auditeur à 1,5 m -->
+  <text x="40" y="90" font-size="14" font-weight="bold" fill="#111213">Vue de face et axe d'écoute (schéma, sans échelle)</text>
+  <!-- sol -->
+  <line x1="40" y1="470" x2="560" y2="470" stroke="#111213" stroke-width="2"/>
+  <!-- montants fixes 40x40 -->
+  <rect x="90" y="130" width="24" height="340" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+  <rect x="310" y="130" width="24" height="340" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+  <!-- traverse fixe -->
+  <rect x="114" y="292" width="196" height="14" fill="#C9CCD1" stroke="#111213" stroke-width="1"/>
+  <!-- écran mobile (positions extrêmes en pointillés) -->
+  <rect x="140" y="150" width="144" height="100" fill="#f5f6f7" stroke="#111213" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="150" y="205" font-size="11" fill="#555">écran mobile (positions extrêmes — à relever)</text>
+  <!-- barre de son sur traverse -->
+  <rect x="122" y="295" width="180" height="25" fill="#111213" stroke="#111213"/>
+  <text x="130" y="312" font-size="11" fill="#f5f6f7">barre de son (388 x 72 x 54)</text>
+  <!-- hauteur 1,30 m -->
+  <line x1="60" y1="307" x2="90" y2="307" stroke="#1C2E57" stroke-width="1"/>
+  <line x1="60" y1="470" x2="90" y2="470" stroke="#1C2E57" stroke-width="1"/>
+  <line x1="68" y1="307" x2="68" y2="470" stroke="#1C2E57" stroke-width="1"/>
+  <text x="10" y="395" font-size="12" fill="#1C2E57">≈ 1,30 m</text>
+  <!-- auditeur à 1,5 m -->
+  <circle cx="440" cy="215" r="14" fill="none" stroke="#1C2E57" stroke-width="2"/>
+  <line x1="440" y1="229" x2="440" y2="400" stroke="#1C2E57" stroke-width="2"/>
+  <line x1="440" y1="470" x2="440" y2="400" stroke="#1C2E57" stroke-width="2"/>
+  <text x="462" y="225" font-size="12" fill="#1C2E57">oreille ≈ 1,55 m</text>
+  <!-- distance 1,5 m -->
+  <line x1="302" y1="440" x2="440" y2="440" stroke="#111213" stroke-width="1"/>
+  <line x1="302" y1="434" x2="302" y2="446" stroke="#111213" stroke-width="1"/>
+  <line x1="440" y1="434" x2="440" y2="446" stroke="#111213" stroke-width="1"/>
+  <text x="345" y="455" font-size="13" fill="#111213">1,50 m (face, ±20 cm)</text>
+  <!-- axe acoustique -->
+  <line x1="302" y1="300" x2="428" y2="222" stroke="#C4551A" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <text x="318" y="268" font-size="11" fill="#C4551A">axe orienté vers l'oreille</text>
+  <text x="40" y="500" font-size="12" fill="#333">Barre sur traverse fixe, hors course de l'écran et du berceau ; jamais sur l'écran mobile.</text>
+  <text x="40" y="518" font-size="12" fill="#333">Grille dégagée (≥ 50 mm devant), pas de paroi à moins de 100 mm sur les côtés.</text>
+
+  <!-- Potence : vue de côté -->
+  <text x="600" y="90" font-size="14" font-weight="bold" fill="#111213">Potence (vue de côté, échelle 3 px/mm)</text>
+  <g transform="translate(650,120)">
+    <!-- profilé -->
+    <rect x="-40" y="0" width="40" height="220" fill="#C9CCD1" stroke="#111213" stroke-width="1.5"/>
+    <text x="-36" y="240" font-size="11" fill="#333">montant</text>
+    <!-- joue 60x5x80 : ici X vertical 0..80 (vers le bas), Y horizontal 0..85 -->
+    <rect x="0" y="0" width="15" height="240" fill="#3a3f45" stroke="#111213" stroke-width="1.2"/>
+    <!-- plateau Y 5..85, ép. 5 -> Z 0..5 en bas de la joue? repère: plateau porte en bas -->
+    <rect x="15" y="225" width="240" height="15" fill="#3a3f45" stroke="#111213" stroke-width="1.2"/>
+    <!-- butées de coin avant -->
+    <rect x="219" y="180" width="36" height="45" fill="#3a3f45" stroke="#111213" stroke-width="1.2"/>
+    <!-- coussin -->
+    <rect x="39" y="219" width="165" height="6" fill="#2C4580" fill-opacity="0.5" stroke="#1C2E57" stroke-width="1"/>
+    <!-- barre posée -->
+    <rect x="24" y="135" width="216" height="84" fill="#111213" fill-opacity="0.15" stroke="#111213" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="34" y="180" font-size="11" fill="#111213">barre 388 x 72 x 54 (hypothèse)</text>
+    <!-- fentes de sangle -->
+    <rect x="72" y="228" width="12" height="12" fill="#f5f6f7"/>
+    <rect x="162" y="228" width="12" height="12" fill="#f5f6f7"/>
+    <text x="60" y="265" font-size="11" fill="#333">2 fentes de sangle 30 x 4</text>
+    <!-- trous M5 -->
+    <rect x="4" y="54" width="7" height="16" fill="#f5f6f7"/>
+    <rect x="4" y="174" width="7" height="16" fill="#f5f6f7"/>
+    <line x1="15" y1="62" x2="70" y2="62" stroke="#555" stroke-width="1"/>
+    <text x="74" y="66" font-size="11" fill="#333">2 trous M5 (5,4 x 5,4) entraxe 40 — écrous en T rainure 8</text>
+    <!-- cotes -->
+    <line x1="-40" y1="-20" x2="-40" y2="240" stroke="none"/>
+    <line x1="-70" y1="0" x2="-70" y2="240" stroke="#111213" stroke-width="1"/>
+    <line x1="-76" y1="0" x2="-64" y2="0" stroke="#111213" stroke-width="1"/>
+    <line x1="-76" y1="240" x2="-64" y2="240" stroke="#111213" stroke-width="1"/>
+    <text x="-110" y="125" font-size="12" fill="#111213">80</text>
+    <line x1="0" y1="285" x2="255" y2="285" stroke="#111213" stroke-width="1"/>
+    <line x1="0" y1="279" x2="0" y2="291" stroke="#111213" stroke-width="1"/>
+    <line x1="255" y1="279" x2="255" y2="291" stroke="#111213" stroke-width="1"/>
+    <text x="115" y="303" font-size="12" fill="#111213">85 (plateau 80 + joue 5)</text>
+  </g>
+  <text x="600" y="465" font-size="12" fill="#333">Potence : 60 x 85 x 80 mm — 48 308 mm³ ≈ 61,4 g PETG (2 par barre ≈ 123 g).</text>
+  <text x="600" y="483" font-size="12" fill="#333">Coussin TPU 55 x 75 x 2 mm ≈ 10,3 g (1 par potence).</text>
+  <text x="600" y="503" font-size="12" fill="#333">Butées de coin : laissant la grille centrale (X 12..48) dégagée.</text>
+
+  <!-- Chaîne audio -->
+  <text x="40" y="558" font-size="14" font-weight="bold" fill="#111213">Chaîne audio</text>
+  <text x="40" y="580" font-size="13" fill="#111213">PC (sortie casque 3,5 mm) → câble jack 3,5 stéréo blindé (1–2 m) → entrée LINE de la barre (côté) ; bloc secteur 12 V 1,5 A fourni → 230 V via prise de la borne.</text>
+  <text x="40" y="600" font-size="13" fill="#111213">Câble audio éloigné du câble moteur et de l'alimentation LED (croisement à angle droit) ; volume plafonné par logiciel (≤ 75 %) ; son coupé avant le premier geste visiteur.</text>
+  <text x="40" y="622" font-size="12" fill="#444">Autres entrées (USB, optique, RCA, Bluetooth) non utilisées : pas d'appairage Bluetooth sur la borne.</text>
+</svg>

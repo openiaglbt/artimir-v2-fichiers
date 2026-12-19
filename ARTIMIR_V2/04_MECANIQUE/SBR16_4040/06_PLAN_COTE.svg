@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="1380" viewBox="0 0 1750 1380" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.t{font-size:15px;fill:#111213}.tb{font-size:15px;font-weight:bold;fill:#111213}.tt{font-size:14px;fill:#1C2E57;font-weight:bold}.s{font-size:12px;fill:#555}.r{font-size:12px;fill:#8a1c1c}.g{font-size:12px;fill:#1c6b3a}</style>
+<text x="60" y="58" class="tt">PLAN (dessus) — méplat 50 × 8 × 1 000, EN AW-6082 T6 — échelle 1,25:1 à l'écran</text>
+<rect x="130.0" y="198.75" width="1250.0" height="62.5" fill="#eef1f6" stroke="#111213" stroke-width="2"/>
+<circle cx="208.1" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="208.1" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="364.4" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="364.4" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="520.6" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="520.6" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="676.9" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="676.9" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="833.1" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="833.1" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="989.4" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="989.4" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="1145.6" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="1145.6" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="1301.9" cy="230.0" r="4.12" fill="#fff" stroke="#111213" stroke-width="1.6"/>
+<circle cx="1301.9" cy="230.0" r="7.75" fill="none" stroke="#1C2E57" stroke-width="1.1" stroke-dasharray="3 2"/>
+<circle cx="155.0" cy="211.25" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="155.0" cy="211.25" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="155.0" cy="248.75" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="155.0" cy="248.75" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="405.0" cy="211.25" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="405.0" cy="211.25" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="405.0" cy="248.75" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="405.0" cy="248.75" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="655.0" cy="211.25" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="655.0" cy="211.25" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="655.0" cy="248.75" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="655.0" cy="248.75" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="905.0" cy="211.25" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="905.0" cy="211.25" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="905.0" cy="248.75" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="905.0" cy="248.75" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="1155.0" cy="211.25" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="1155.0" cy="211.25" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<circle cx="1155.0" cy="248.75" r="2.62" fill="#fff" stroke="#b03030" stroke-width="1.4"/>
+<circle cx="1155.0" cy="248.75" r="3.12" fill="none" stroke="#b03030" stroke-width="0.8" stroke-dasharray="2 2"/>
+<line x1="100.0" y1="230.0" x2="1410.0" y2="230.0" stroke="#1C2E57" stroke-width="0.8" stroke-dasharray="14 4 3 4"/>
+<line x1="130.0" y1="156.75" x2="1380.0" y2="156.75" stroke="#111213" stroke-width="1"/>
+<line x1="130.0" y1="150.75" x2="130.0" y2="162.75" stroke="#111213" stroke-width="1"/>
+<line x1="130.0" y1="156.75" x2="130.0" y2="269.25" stroke="#111213" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1380.0" y1="150.75" x2="1380.0" y2="162.75" stroke="#111213" stroke-width="1"/>
+<line x1="1380.0" y1="156.75" x2="1380.0" y2="269.25" stroke="#111213" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="755.0" y="148.75" text-anchor="middle" class="t" fill="#111213">1 000 (longueur cible Q1 B)</text>
+<line x1="130.0" y1="303.25" x2="208.1" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="130.0" y1="297.25" x2="130.0" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="130.0" y1="303.25" x2="130.0" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="208.1" y1="297.25" x2="208.1" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="208.1" y1="303.25" x2="208.1" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="169.1" y="295.25" text-anchor="middle" class="tb" fill="#1C2E57">62,5</text>
+<line x1="208.1" y1="303.25" x2="364.4" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="208.1" y1="297.25" x2="208.1" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="208.1" y1="303.25" x2="208.1" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="364.4" y1="297.25" x2="364.4" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="364.4" y1="303.25" x2="364.4" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="286.2" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="364.4" y1="303.25" x2="520.6" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="364.4" y1="297.25" x2="364.4" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="364.4" y1="303.25" x2="364.4" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="520.6" y1="297.25" x2="520.6" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="520.6" y1="303.25" x2="520.6" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="442.5" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="520.6" y1="303.25" x2="676.9" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="520.6" y1="297.25" x2="520.6" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="520.6" y1="303.25" x2="520.6" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="676.9" y1="297.25" x2="676.9" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="676.9" y1="303.25" x2="676.9" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="598.8" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="676.9" y1="303.25" x2="833.1" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="676.9" y1="297.25" x2="676.9" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="676.9" y1="303.25" x2="676.9" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="833.1" y1="297.25" x2="833.1" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="833.1" y1="303.25" x2="833.1" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="755.0" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="833.1" y1="303.25" x2="989.4" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="833.1" y1="297.25" x2="833.1" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="833.1" y1="303.25" x2="833.1" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="989.4" y1="297.25" x2="989.4" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="989.4" y1="303.25" x2="989.4" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="911.2" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="989.4" y1="303.25" x2="1145.6" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="989.4" y1="297.25" x2="989.4" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="989.4" y1="303.25" x2="989.4" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1145.6" y1="297.25" x2="1145.6" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1145.6" y1="303.25" x2="1145.6" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="1067.5" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="1145.6" y1="303.25" x2="1301.9" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1145.6" y1="297.25" x2="1145.6" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1145.6" y1="303.25" x2="1145.6" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1301.9" y1="297.25" x2="1301.9" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1301.9" y1="303.25" x2="1301.9" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="1223.8" y="295.25" text-anchor="middle" class="t" fill="#1C2E57">125</text>
+<line x1="1301.9" y1="303.25" x2="1380.0" y2="303.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1301.9" y1="297.25" x2="1301.9" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1301.9" y1="303.25" x2="1301.9" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1380.0" y1="297.25" x2="1380.0" y2="309.25" stroke="#1C2E57" stroke-width="1"/>
+<line x1="1380.0" y1="303.25" x2="1380.0" y2="269.25" stroke="#1C2E57" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="1340.9" y="295.25" text-anchor="middle" class="tb" fill="#1C2E57">62,5</text>
+<text x="755.0" y="337.25" text-anchor="middle" class="tt">8 fixations M6 traversantes, fraisées 90° — Ø6,6 passage / Ø12,4 fraisure (ISO 10642) — pas proposé : 125 (non validé)</text>
+<line x1="130.0" y1="377.25" x2="155.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="130.0" y1="371.25" x2="130.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="130.0" y1="377.25" x2="130.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="155.0" y1="371.25" x2="155.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="155.0" y1="377.25" x2="155.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="142.5" y="369.25" text-anchor="middle" class="r" fill="#b03030">N = 20</text>
+<line x1="155.0" y1="377.25" x2="405.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="155.0" y1="371.25" x2="155.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="155.0" y1="377.25" x2="155.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="405.0" y1="371.25" x2="405.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="405.0" y1="377.25" x2="405.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="280.0" y="369.25" text-anchor="middle" class="r" fill="#b03030">P = 200</text>
+<line x1="405.0" y1="377.25" x2="655.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="405.0" y1="371.25" x2="405.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="405.0" y1="377.25" x2="405.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="655.0" y1="371.25" x2="655.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="655.0" y1="377.25" x2="655.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="530.0" y="369.25" text-anchor="middle" class="r" fill="#b03030">P = 200</text>
+<line x1="655.0" y1="377.25" x2="905.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="655.0" y1="371.25" x2="655.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="655.0" y1="377.25" x2="655.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="905.0" y1="371.25" x2="905.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="905.0" y1="377.25" x2="905.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="780.0" y="369.25" text-anchor="middle" class="r" fill="#b03030">P = 200</text>
+<line x1="905.0" y1="377.25" x2="1155.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="905.0" y1="371.25" x2="905.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="905.0" y1="377.25" x2="905.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1155.0" y1="371.25" x2="1155.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="1155.0" y1="377.25" x2="1155.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="1030.0" y="369.25" text-anchor="middle" class="r" fill="#b03030">P = 200</text>
+<line x1="1155.0" y1="377.25" x2="1380.0" y2="377.25" stroke="#b03030" stroke-width="1"/>
+<line x1="1155.0" y1="371.25" x2="1155.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="1155.0" y1="377.25" x2="1155.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<line x1="1380.0" y1="371.25" x2="1380.0" y2="383.25" stroke="#b03030" stroke-width="1"/>
+<line x1="1380.0" y1="377.25" x2="1380.0" y2="387.25" stroke="#b03030" stroke-width="0.5" stroke-dasharray="2 3"/>
+<text x="1267.5" y="369.25" text-anchor="middle" class="r" fill="#b03030">180</text>
+<text x="755.0" y="411.25" text-anchor="middle" class="r">M5 : 10 avant-trous Ø4,2 (x = ±15), taraudés EN PLACE avec le rail comme gabarit — P = 200 et N = 20 NON CONFIRMÉS (sources 150/200 mm) — À MESURER</text>
+<line x1="102.0" y1="198.75" x2="102.0" y2="261.25" stroke="#111213" stroke-width="1"/>
+<text x="94.0" y="235.0" text-anchor="end" class="tb">50</text>
+<line x1="755.0" y1="190.75" x2="755.0" y2="198.75" stroke="#1C2E57" stroke-width="0.7"/>
+<text x="761.0" y="188.75" class="s">axes des M5 à ±15 de l'axe (cote C = 30 du rail) ; bords de barre à ±25 ; jeu latéral M6–M5 ≈ 6,5 mm</text>
+<text x="60" y="455" class="tt">COUPE A-A (transversale) — montage : barre + profilé 40×40L + rail SBR16 (schéma de principe, échelle 5,5:1)</text>
+<rect x="270.0" y="690.0" width="220.0" height="220.0" fill="#dfe5ec" stroke="#111213" stroke-width="2"/>
+<polygon points="349.8,690.0 358.0,698.2 358.0,709.2 338.8,709.2 338.8,736.8 352.5,753.2 380.0,757.1 407.5,753.2 421.2,736.8 421.2,709.2 402.0,709.2 402.0,698.2 410.2,690.0" fill="#ffffff" stroke="#111213" stroke-width="1.5"/>
+<circle cx="380.0" cy="833.0" r="18.7" fill="#fff" stroke="#555" stroke-width="1"/>
+<text x="407.5" y="837.0" class="s">noyau Ø6,8</text>
+<rect x="242.5" y="646.0" width="275.0" height="44.0" fill="#f6e6c8" stroke="#111213" stroke-width="2"/>
+<rect x="270.0" y="618.5" width="220.0" height="27.5" fill="#c9ccd1" stroke="#111213" stroke-width="2"/>
+<polygon points="325.0,618.5 435.0,618.5 429.5,508.5 330.5,508.5" fill="#c9ccd1" stroke="#111213" stroke-width="1.5"/>
+<circle cx="380.0" cy="508.5" r="44.0" fill="#c9ccd1" stroke="#111213" stroke-width="2"/>
+<circle cx="380.0" cy="508.5" r="16.5" fill="none" stroke="#555" stroke-width="1" stroke-dasharray="3 2"/>
+<polygon points="345.9,646.0 414.1,646.0 398.15,661.95 361.85,661.95" fill="#4a5568" stroke="#111213" stroke-width="1"/>
+<rect x="361.85" y="661.95" width="36.3" height="46.75" fill="#4a5568" stroke="#111213" stroke-width="1"/>
+<rect x="338.75" y="712.0" width="82.5" height="30.25" fill="#8a94a6" stroke="#111213" stroke-width="1.5"/>
+<rect x="283.75" y="618.5" width="27.5" height="71.5" fill="#2f3b52" stroke="#111213" stroke-width="0.8"/>
+<rect x="275.5" y="613.0" width="44.0" height="16.5" fill="#2f3b52" stroke="#111213" stroke-width="0.8"/>
+<rect x="448.75" y="618.5" width="27.5" height="71.5" fill="#2f3b52" stroke="#111213" stroke-width="0.8"/>
+<rect x="440.5" y="613.0" width="44.0" height="16.5" fill="#2f3b52" stroke="#111213" stroke-width="0.8"/>
+<line x1="535.5" y1="646.0" x2="535.5" y2="690.0" stroke="#111213" stroke-width="1"/>
+<line x1="530.5" y1="646.0" x2="540.5" y2="646.0" stroke="#111213" stroke-width="1"/>
+<line x1="530.5" y1="690.0" x2="540.5" y2="690.0" stroke="#111213" stroke-width="1"/>
+<text x="543.5" y="672.0" class="t" fill="#111213">8</text>
+<line x1="542.0" y1="618.5" x2="542.0" y2="508.5" stroke="#111213" stroke-width="1"/>
+<line x1="537.0" y1="618.5" x2="547.0" y2="618.5" stroke="#111213" stroke-width="1"/>
+<line x1="537.0" y1="508.5" x2="547.0" y2="508.5" stroke="#111213" stroke-width="1"/>
+<text x="550.0" y="567.5" class="t" fill="#111213">25 (axe / fond)</text>
+<line x1="182.5" y1="646.0" x2="182.5" y2="690.0" stroke="#b03030" stroke-width="1"/>
+<line x1="177.5" y1="646.0" x2="187.5" y2="646.0" stroke="#b03030" stroke-width="1"/>
+<line x1="177.5" y1="690.0" x2="187.5" y2="690.0" stroke="#b03030" stroke-width="1"/>
+<text x="174.5" y="672.0" class="t" fill="#b03030">8</text>
+<line x1="242.5" y1="948.0" x2="517.5" y2="948.0" stroke="#111213" stroke-width="1"/>
+<line x1="242.5" y1="943.0" x2="242.5" y2="953.0" stroke="#111213" stroke-width="1"/>
+<line x1="517.5" y1="943.0" x2="517.5" y2="953.0" stroke="#111213" stroke-width="1"/>
+<text x="380.0" y="966.0" text-anchor="middle" class="t" fill="#111213">50 (méplat)</text>
+<line x1="270.0" y1="986.0" x2="490.0" y2="986.0" stroke="#111213" stroke-width="1"/>
+<line x1="270.0" y1="981.0" x2="270.0" y2="991.0" stroke="#111213" stroke-width="1"/>
+<line x1="490.0" y1="981.0" x2="490.0" y2="991.0" stroke="#111213" stroke-width="1"/>
+<text x="380.0" y="1004.0" text-anchor="middle" class="t" fill="#111213">40 (profilé / semelle rail)</text>
+<line x1="297.5" y1="1024.0" x2="462.5" y2="1024.0" stroke="#111213" stroke-width="1"/>
+<line x1="297.5" y1="1019.0" x2="297.5" y2="1029.0" stroke="#111213" stroke-width="1"/>
+<line x1="462.5" y1="1019.0" x2="462.5" y2="1029.0" stroke="#111213" stroke-width="1"/>
+<text x="380.0" y="1042.0" text-anchor="middle" class="t" fill="#111213">30 (C : trous M5)</text>
+<text x="591.5" y="608.5" class="tb">Rail SBR16 (enveloppe simplifiée) : semelle 40 × 5, arbre Ø16</text>
+<text x="591.5" y="661.0" class="tb">Méplat 50 × 8 — EN AW-6082 T6</text>
+<text x="591.5" y="684.0" class="t">M6 fraisé 90° (ISO 10642) toutes les 125 mm → écrou en T M6</text>
+<text x="591.5" y="706.0" class="t">dans la rainure centrale 8 mm du profilé 40×40L</text>
+<text x="591.5" y="730.0" class="t">Profilé 40×40L I-Type rainure 8 (MOTEDIS candidat)</text>
+<text x="591.5" y="752.0" class="t">M5 × 12 (8.8) à travers la semelle du rail, taraudés dans le méplat</text>
+<text x="591.5" y="774.0" class="t">2 rangées à ±15 mm ; engagement 7 mm (1,4·d)</text>
+<text x="591.5" y="802.0" class="r">La barre couvre les M6 : monter la barre sur le profilé AVANT le rail.</text>
+<text x="591.5" y="824.0" class="r">Géométrie de rainure schématique ; STEP exact : ref_motedis_P40L_N8_I.stp</text>
+<line x1="40" y1="1276" x2="1710" y2="1276" stroke="#111213" stroke-width="1"/>
+<text x="60" y="1298" class="tt">ARTIMIR V2 — Étude SBR16 / 4040 — Plan provisoire du méplat support — Réf. 06_PLAN_COTE — 19/12/2026 — V1</text>
+<text x="60" y="1320" class="s">Statut : PROVISOIRE. Aucune cote de fabrication libérée. Matière : EN AW-6082 T6. Masse : 1,07 kg/pièce. Unités : mm.</text>
+<text x="60" y="1340" class="s">Légende : noir = cote de conception (Q1 B) ; bleu = proposition non validée (M6) ; rouge = cote À MESURER (P, N des perçages du rail).</text>
+<text x="60" y="1360" class="r">À mesurer avant perçage : pas P, retrait N, diamètre S1, épaisseur de semelle, profilé réellement reçu (lèvres/cavité), platine réelle (C, trame M5 32×30).</text>
+</svg>

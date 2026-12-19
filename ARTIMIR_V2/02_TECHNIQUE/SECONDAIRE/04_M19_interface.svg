@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="900" fill="#f7f8fa"/>
+  <text x="40" y="50" font-size="28" font-weight="bold" fill="#111213">ARTIMIR V2 — M.19 : implantation boutons accessible + appel opérateur (proposition, 19/12/2026)</text>
+  <text x="40" y="80" font-size="16" fill="#555">Vue de face de la borne — cotes de principe NON validées (à reprendre après mesures). Charte : #111213, #C9CCD1, #1C2E57/#2C4580.</text>
+
+  <!-- Sol -->
+  <line x1="60" y1="780" x2="760" y2="780" stroke="#111213" stroke-width="4"/>
+  <text x="65" y="805" font-size="15" fill="#333">Sol fini (±0)</text>
+
+  <!-- Borne -->
+  <rect x="180" y="160" width="420" height="620" rx="14" fill="#111213" stroke="#C9CCD1" stroke-width="4"/>
+  <!-- Ecran portrait -->
+  <rect x="330" y="200" width="150" height="270" rx="4" fill="#1C2E57" stroke="#C9CCD1" stroke-width="3"/>
+  <text x="405" y="330" font-size="15" fill="#fff" text-anchor="middle">ÉCRAN</text>
+  <text x="405" y="350" font-size="13" fill="#C9CCD1" text-anchor="middle">portrait (hors zone bouton)</text>
+
+  <!-- Zone boutons : face avant côté droit (vue de face = gauche du dessin ? on dessine cote a cote a droite de l'ecran) -->
+  <rect x="490" y="330" width="90" height="260" rx="10" fill="#2C4580" stroke="#C9CCD1" stroke-width="2"/>
+  <circle cx="535" cy="400" r="32" fill="#2e9d55" stroke="#fff" stroke-width="3"/>
+  <text x="535" y="406" font-size="22" fill="#fff" text-anchor="middle">✔</text>
+  <text x="535" y="450" font-size="11" fill="#fff" text-anchor="middle">VALIDER</text>
+  <circle cx="535" cy="520" r="32" fill="#C9CCD1" stroke="#111213" stroke-width="3"/>
+  <text x="535" y="528" font-size="22" fill="#1C2E57" text-anchor="middle">i</text>
+  <text x="535" y="568" font-size="11" fill="#fff" text-anchor="middle">AIDE</text>
+
+  <!-- Cotation hauteur axe bouton 1000 mm -->
+  <line x1="120" y1="780" x2="120" y2="400" stroke="#1C2E57" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="110" y1="400" x2="150" y2="400" stroke="#1C2E57" stroke-width="2"/>
+  <text x="20" y="600" font-size="15" fill="#1C2E57" transform="rotate(-90 20 600)">axe boutons ≈ 1 000 mm (plage visée 950–1 050)</text>
+
+  <!-- Distance horizontale -->
+  <line x1="180" y1="840" x2="535" y2="840" stroke="#555" stroke-width="2"/>
+  <text x="300" y="865" font-size="14" fill="#333">≈ 250–300 mm du bord avant</text>
+
+  <!-- Appel telephonique : legende a droite -->
+  <rect x="820" y="150" width="340" height="620" rx="12" fill="#ffffff" stroke="#C9CCD1" stroke-width="2"/>
+  <text x="840" y="185" font-size="18" font-weight="bold" fill="#111213">Principes d'implantation</text>
+  <text x="840" y="220" font-size="14" fill="#222">• Hauteur axe : ≈ 1 000 mm</text>
+  <text x="840" y="245" font-size="14" fill="#222">  (ADA 308 : 380–1 220 mm)</text>
+  <text x="840" y="270" font-size="14" fill="#222">• Effort ≤ 5 N (ADA ≤ 22 N)</text>
+  <text x="840" y="295" font-size="14" fill="#222">• Collerette Ø ≥ 70 mm, main ouverte</text>
+  <text x="840" y="320" font-size="14" fill="#222">• Hors zone de mouvement de l'écran</text>
+  <text x="840" y="345" font-size="14" fill="#222">• Côté visiteur, dégagement sol ≥ 0,8 × 1,2 m</text>
+  <text x="840" y="385" font-size="18" font-weight="bold" fill="#111213">Retours utilisateur</text>
+  <circle cx="855" cy="415" r="9" fill="#2e9d55"/><text x="875" y="420" font-size="14" fill="#222">Valider : clic + anneau blanc bref</text>
+  <circle cx="855" cy="445" r="9" fill="#2C4580"/><text x="875" y="450" font-size="14" fill="#222">Veille : bleu qui respire (lent)</text>
+  <circle cx="855" cy="475" r="9" fill="#e08020"/><text x="875" y="480" font-size="14" fill="#222">En cours : orange respiration</text>
+  <circle cx="855" cy="505" r="9" fill="#d02828"/><text x="875" y="510" font-size="14" fill="#222">Aide / erreur : rouge FIXE</text>
+  <text x="840" y="550" font-size="14" fill="#222">• Pictos 40–60 mm + texte lisible</text>
+  <text x="840" y="575" font-size="14" fill="#222">• Étiquette « Appuyez pour commencer »</text>
+  <text x="840" y="600" font-size="14" fill="#222">• Bouton AIDE ≠ arrêt d'urgence (M.6)</text>
+  <text x="840" y="625" font-size="14" fill="#222">• Câblage : NO low-active, pull-up 10 kΩ</text>
+  <text x="840" y="650" font-size="14" fill="#222">• Anti-rebond 20 ms ; verrou 400 ms</text>
+  <text x="840" y="675" font-size="14" fill="#222">• Liaison série USB Arduino ↔ PC</text>
+  <text x="840" y="700" font-size="14" fill="#222">• Aucun achat avant devis/validation</text>
+
+  <!-- Note bas de page -->
+  <text x="40" y="885" font-size="12" fill="#666">Proposition de travail — ARTIMIR_V2/02_TECHNIQUE/SECONDAIRE/04_M19_BOUTON_ACCESSIBLE.md — ne vaut pas plan de fabrication.</text>
+</svg>
