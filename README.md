@@ -290,7 +290,7 @@ Les documents de conception et les pages de suivi restent dans Notion. Ce dépô
 
 ### `ARTIMIR_V2/05_ELECTRONIQUE`
 
-- [02_M8_SCHEMA_ALIM.svg](ARTIMIR_V2/05_ELECTRONIQUE/02_M8_SCHEMA_ALIM.svg) — 8542 octets
+- [02_M8_SCHEMA_ALIM.svg](ARTIMIR_V2/05_ELECTRONIQUE/02_M8_SCHEMA_ALIM.svg) — 8951 octets
 
 ### `ARTIMIR_V2/06_SECURITE`
 

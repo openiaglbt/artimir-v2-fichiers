@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Arial, Helvetica, sans-serif">
   <rect width="1200" height="760" fill="#111213"/>
   <text x="30" y="42" fill="#f5f6f7" font-size="24" font-weight="bold">ARTIMIR V2 — M.8 : schéma de distribution des alimentations (pré-dimensionnement)</text>
-  <text x="30" y="66" fill="#C9CCD1" font-size="14">19/12/2026 — v1 — valeurs sous hypothèses, sections et fusibles À TRANCHER après mesures — aucun achat</text>
+  <text x="30" y="66" fill="#C9CCD1" font-size="14">19/12/2026 — v2 — enceinte active M.12 v2 et LRS-75-5 recommandé — sections et fusibles À TRANCHER après mesures — aucun achat</text>
 
   <!-- 230V source -->
   <rect x="30" y="100" width="180" height="80" rx="8" fill="#1C2E57" stroke="#f5f6f7" stroke-width="2"/>
@@ -41,10 +41,10 @@
   <text x="814" y="282" fill="#8fa8dd" font-size="12">cordon d'origine</text>
 
   <rect x="960" y="200" width="200" height="100" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
-  <text x="974" y="224" fill="#f5f6f7" font-size="14" font-weight="bold">Audio (M.12)</text>
-  <text x="974" y="244" fill="#C9CCD1" font-size="12">candidat barre de son</text>
-  <text x="974" y="262" fill="#C9CCD1" font-size="12">15 W nom / 50 W pointe (Hyp)</text>
-  <text x="974" y="282" fill="#8fa8dd" font-size="12">à mesurer selon choix</text>
+  <text x="974" y="224" fill="#f5f6f7" font-size="13" font-weight="bold">Enceinte active (M.12 v2)</text>
+  <text x="974" y="244" fill="#C9CCD1" font-size="12">bloc 12 V 1,5 A fourni</text>
+  <text x="974" y="262" fill="#C9CCD1" font-size="12">6 W nom / 18 W pointe</text>
+  <text x="974" y="282" fill="#8fa8dd" font-size="12">sur la rampe 230 V</text>
 
   <!-- 12V PSU -->
   <rect x="30" y="340" width="250" height="120" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
@@ -80,16 +80,20 @@
 
   <!-- 5V LED PSU -->
   <rect x="30" y="590" width="300" height="130" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
-  <text x="44" y="616" fill="#f5f6f7" font-size="14" font-weight="bold">Alim 5 V LED (LRS-100-5 candidat)</text>
-  <text x="44" y="636" fill="#C9CCD1" font-size="12">5 V / 18 A / 90 W — non validé</text>
-  <text x="44" y="654" fill="#C9CCD1" font-size="12">WS2812B : 108 px (Hyp) = 2 A moyen</text>
-  <text x="44" y="672" fill="#C9CCD1" font-size="12">6,5 A max blanc = 32,5 W</text>
+  <text x="44" y="616" fill="#f5f6f7" font-size="12.5" font-weight="bold">Alim 5 V LED (LRS-75-5 recommandé)</text>
+  <text x="44" y="636" fill="#C9CCD1" font-size="12">5 V / 14 A / 70 W — recommandé provisoire</text>
+  <text x="44" y="654" fill="#C9CCD1" font-size="12">WS2812B : 108 px (Hyp), 1,3–2,9 A réels</text>
+  <text x="44" y="672" fill="#C9CCD1" font-size="12">pointe blanc 6,48 A = 32,4 W</text>
   <text x="44" y="692" fill="#e0a030" font-size="12">câble 4 mm² ou 2 × 2,5 mm² — ΔU ≤ 3 %</text>
   <line x1="80" y1="240" x2="80" y2="590" stroke="#C9CCD1" stroke-width="2" stroke-dasharray="4 4"/>
-  <line x1="330" y1="655" x2="420" y2="655" stroke="#f5f6f7" stroke-width="3"/>
-  <rect x="420" y="625" width="300" height="60" rx="6" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
-  <text x="434" y="649" fill="#f5f6f7" font-size="13" font-weight="bold">Bandes LED 2 montants verticaux</text>
-  <text x="434" y="669" fill="#C9CCD1" font-size="12">injection par montant — longueur à relever</text>
+  <line x1="330" y1="655" x2="348" y2="655" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="348" y="633" width="92" height="44" rx="6" fill="#16191d" stroke="#e0a030" stroke-width="1.5"/>
+  <text x="358" y="652" fill="#f5f6f7" font-size="12" font-weight="bold">F5 7,5 A T</text>
+  <text x="358" y="668" fill="#C9CCD1" font-size="10">plafond 6,0 A</text>
+  <line x1="440" y1="655" x2="470" y2="655" stroke="#f5f6f7" stroke-width="3"/>
+  <rect x="470" y="625" width="290" height="60" rx="6" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
+  <text x="484" y="649" fill="#f5f6f7" font-size="13" font-weight="bold">Bandes LED 2 montants verticaux</text>
+  <text x="484" y="669" fill="#C9CCD1" font-size="12">injection par montant — longueur à relever</text>
 
   <!-- 5V logic -->
   <rect x="780" y="490" width="390" height="170" rx="8" fill="#16191d" stroke="#C9CCD1" stroke-width="1.5"/>
@@ -103,6 +107,6 @@
 
   <!-- totals -->
   <rect x="640" y="690" width="530" height="52" rx="6" fill="#1C2E57" stroke="#2C4580" stroke-width="1.5"/>
-  <text x="654" y="712" fill="#f5f6f7" font-size="13" font-weight="bold">Total AC (Hyp) : ≈ 470 W nominal / ≈ 723 W pointe → 2,0–3,1 A à 230 V</text>
+  <text x="654" y="712" fill="#f5f6f7" font-size="13" font-weight="bold">Total AC (Hyp) : ≈ 460 W nominal / ≈ 661 W pointe → 2,0–2,9 A à 230 V</text>
   <text x="654" y="732" fill="#C9CCD1" font-size="13">Total 12 V : 36 W nominal / 96 W scénario 8 A → alim 120 W suffisante sous réserve de mesure</text>
 </svg>
